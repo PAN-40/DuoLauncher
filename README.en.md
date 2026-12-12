@@ -11,6 +11,10 @@ duoWallpaper is a wallpaper tool for dual-screen Android handhelds. Pick one ima
 
 ## Screenshots from a dual-screen handheld
 
+| Upper screen · Waiting for wallpaper | Lower screen · Choose an image |
+| --- | --- |
+| ![Upper screen waiting for a wallpaper when the app opens](docs/screenshots/upper-welcome.png) | ![Lower screen with Choose image and About before selecting a wallpaper](docs/screenshots/lower-welcome.png) |
+
 | Upper screen preview | Lower screen editor |
 | --- | --- |
 | ![Upper screen showing its part of the wallpaper](docs/screenshots/upper-preview.png) | ![Lower screen showing its part of the wallpaper and editing controls](docs/screenshots/lower-editor.png) |

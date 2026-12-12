@@ -11,6 +11,10 @@
 
 ## 掌机实机截图
 
+| 上屏 · 等待壁纸 | 下屏 · 选择图片 |
+| --- | --- |
+| ![打开 App 后，上屏提示等待壁纸](docs/screenshots/upper-welcome.png) | ![尚未选择壁纸时，下屏显示选择图片和关于按钮](docs/screenshots/lower-welcome.png) |
+
 | 上屏预览 | 下屏编辑 |
 | --- | --- |
 | ![上屏显示图片的上半部分](docs/screenshots/upper-preview.png) | ![下屏显示图片的下半部分及编辑工具](docs/screenshots/lower-editor.png) |
