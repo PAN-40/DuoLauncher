@@ -1,25 +1,66 @@
-# duoWallpaper · Dual-screen wallpaper
+# DuoLauncher · Dual-Screen Launcher
 
-[简体中文](README.md) · English
+**A dual-screen home launcher made for the Retroid Pocket Duo: both screens become one desktop, with a continuous dual-screen wallpaper built in.**
 
-duoWallpaper is a wallpaper tool for dual-screen Android handhelds. Pick one image on the lower screen and the app crops it to fit the resolution of each display. Adjust both screens together, or turn off **Sync adjustments** to pan and zoom on each display separately.
+- Device: Retroid Pocket Duo (Android 16)
+- Screens: upper 1920×1080 · lower 1280×960
+- Current version: v15.0 (based on Nova Launcher 8.1.6 dual-screen edition)
 
-- Tap **Full preview** to hide the controls. Press Back to resume editing.
-- Tap **Set wallpaper** to apply the image to the upper screen, lower screen, or both. To activate the root-free live wallpaper for the first time, choose **Home screen** on the Android confirmation screen. Dual-display wallpaper support varies by firmware. You can also export the images and set them in Android settings.
-- Open **About → Language** to follow the system language, use Simplified Chinese, or use English. The app follows the system language by default.
-- Check for updates from **About** or visit [GitHub Releases](https://github.com/yrq-github/duoWallpaper/releases).
+## About
 
-## Screenshots from a dual-screen handheld
+DuoLauncher builds on the mature Nova Launcher dual-screen edition to make full use of both screens on the Retroid Pocket Duo:
 
-| Upper screen · Waiting for wallpaper | Lower screen · Choose an image |
+- **The upper screen is a real desktop**: put frequently used apps, folders and widgets on it—not just a wallpaper and a row of icons.
+- **Dual-screen wallpaper included**: the continuous dual-screen wallpaper from duoWallpaper is built into the launcher, so no separate wallpaper app is needed.
+- **Everything you know from Nova**: the lower screen keeps the familiar home screen, app drawer, icon packs, folders and settings.
+
+## What You Can Do
+
+### Both Screens, One Desktop
+
+- **Lower screen**: the full Nova experience—app drawer, icon packs, home grid, folders, hidden apps, icon editing and more.
+- **Upper screen**: a dedicated upper desktop whose icon size, grid columns and spacing follow the lower screen's settings, so both screens look like one desktop.
+- Upper icons show app labels and work with icon packs.
+
+### Send Apps to the Upper Screen
+
+- Long-press any app on the lower screen and choose **“Send to upper screen”** to place its icon on the upper desktop.
+- Or choose **“Open on upper screen”** to launch the app straight to the upper screen.
+- Long-press an icon on the upper screen to view app info, pick a widget, or remove it.
+
+### Widgets on the Upper Screen
+
+- Long-press a widget on the upper screen to **edit, resize, move or remove** it.
+- Long-press a widget on the lower screen to **send it to the upper screen**.
+- The upper screen's Widgets menu lets you pick widgets already available on the lower screen and add them to the upper screen.
+
+### Continuous Dual-Screen Wallpaper
+
+- Long-press empty space on the lower screen → edit mode → **Wallpaper**, then pick one image for both screens.
+- The image is cropped for the upper/lower screen proportions automatically; supports **sync adjust / separate adjust, gap safe area, reset, full-screen preview, set wallpaper and export**.
+- The first time you apply it, choose **Home screen** in the system confirmation dialog. You can come back anytime to change the image.
+- **Restore last wallpaper**: if the launcher process was killed and the live wallpaper temporarily fell back to the system wallpaper, tap once to restore it without choosing the image again.
+
+### Small Fixes
+
+- **Icon editing fixed**: editing an app icon on the lower screen crops only the icon and no longer jumps to the wallpaper editor.
+- **No accidental wallpaper entry**: the long-press-on-upper-empty-space shortcut to the wallpaper editor has been removed; wallpaper is always configured from the lower screen.
+- **Built in**: no need to install duoWallpaper separately.
+
+## Tips
+
+1. After installing, set DuoLauncher as the default Home app.
+2. Upper-screen icons and widgets are stored separately; if launcher data is cleared, send them from the lower screen again.
+3. After an app update or force-stop, the live wallpaper may fall back to the system static wallpaper—open the wallpaper editor and tap “Restore last wallpaper”.
+4. This version is tuned for the Retroid Pocket Duo (Android 16); other dual-screen devices are untested.
+
+## Screenshots
+
+| Upper screen | Lower screen |
 | --- | --- |
-| ![Upper screen waiting for a wallpaper when the app opens](docs/screenshots/upper-welcome.png) | ![Lower screen with Choose image and About before selecting a wallpaper](docs/screenshots/lower-welcome.png) |
+| ![Upper waiting](docs/screenshots/upper-welcome.png) | ![Lower picker](docs/screenshots/lower-welcome.png) |
+| ![Upper preview](docs/screenshots/upper-preview.png) | ![Lower editor](docs/screenshots/lower-editor.png) |
 
-| Upper screen preview | Lower screen editor |
-| --- | --- |
-| ![Upper screen showing its part of the wallpaper](docs/screenshots/upper-preview.png) | ![Lower screen showing its part of the wallpaper and editing controls](docs/screenshots/lower-editor.png) |
+## Credits
 
-## Author and community
-
-- Author [真系有料 on Bilibili](https://space.bilibili.com/3461572838034339)
-- QQ handheld community **970709221**. Tap the group number in the app’s **About** page to copy it.
+The dual-screen wallpaper feature comes from [duoWallpaper](https://github.com/yrq-github/duoWallpaper) by [@yrq-github](https://github.com/yrq-github). DuoLauncher is based on the community dual-screen edition of [Nova Launcher](https://novalauncher.com/). Thanks to the original authors, and to everyone who tested and gave feedback.
