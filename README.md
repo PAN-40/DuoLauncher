@@ -63,13 +63,6 @@ DuoLauncher 基于成熟的 Nova Launcher 双屏版继续打磨，把双屏掌�
 3. 应用更新或强行停止启动器后，动态壁纸可能会回到系统静态壁纸，进入壁纸编辑界面点「恢复上次壁纸」即可恢复。
 4. 当前版本针对 Retroid Pocket Duo（Android 16）适配，其他双屏设备请自行测试。
 
-## 界面预览
-
-| 上屏 | 下屏 |
-| --- | --- |
-| ![上屏等待壁纸](docs/screenshots/upper-welcome.png) | ![下屏选择图片](docs/screenshots/lower-welcome.png) |
-| ![上屏壁纸预览](docs/screenshots/upper-preview.png) | ![下屏壁纸编辑](docs/screenshots/lower-editor.png) |
-
 ## 项目致谢
 
 本项目的双屏壁纸功能来自 [duoWallpaper](https://github.com/yrq-github/duoWallpaper)（原作者 [@yrq-github](https://github.com/yrq-github)，B站「真系有料」）；双屏启动器基于 [Nova Launcher](https://novalauncher.com/) 的社区双屏修改版继续开发。感谢原作者的分享，也感谢所有在社区中测试和反馈的朋友。
