@@ -4,7 +4,7 @@
 
 - Device: Retroid Pocket Duo (Android 16)
 - Screens: upper 1920×1080 · lower 1280×960
-- Current version: v15.0 (based on Nova Launcher 8.1.6 dual-screen edition)
+- Current version: v15.2 (based on Nova Launcher 8.1.6 dual-screen edition, with duoWallpaper built in)
 
 ## About
 
@@ -36,16 +36,25 @@ DuoLauncher builds on the mature Nova Launcher dual-screen edition to make full 
 
 ### Continuous Dual-Screen Wallpaper
 
-- Long-press empty space on the lower screen → edit mode → **Wallpaper**, then pick one image for both screens.
-- The image is cropped for the upper/lower screen proportions automatically; supports **sync adjust / separate adjust, gap safe area, reset, full-screen preview, set wallpaper and export**.
-- The first time you apply it, choose **Home screen** in the system confirmation dialog. You can come back anytime to change the image.
-- **Restore last wallpaper**: if the launcher process was killed and the live wallpaper temporarily fell back to the system wallpaper, tap once to restore it without choosing the image again.
+- Long-press empty space on the lower screen → edit mode → **Wallpaper** to open the built-in dual-screen wallpaper tool.
+- Two modes are available: **Single image / Dual image**:
+  - **Single image**: one picture is spread across both screens, with linked/separate adjustment, gap safe area and reset.
+  - **Dual image**: pick a picture for the upper screen and another for the lower screen, then zoom and pan each independently.
+- Supports full-screen preview and set wallpaper. The first time you apply it, choose **Home screen** in the system dialog.
+- Tapping **Exit** returns straight to the home screen and leaves Nova edit mode, so the app drawer works normally afterwards.
+- **Restore last wallpaper**: if the launcher process was killed and the live wallpaper temporarily fell back, tap once to restore it without choosing the image again.
 
 ### Small Fixes
 
 - **Icon editing fixed**: editing an app icon on the lower screen crops only the icon and no longer jumps to the wallpaper editor.
 - **No accidental wallpaper entry**: the long-press-on-upper-empty-space shortcut to the wallpaper editor has been removed; wallpaper is always configured from the lower screen.
+- **Cleaner UI**: the built-in wallpaper tool drops the About page and image export, with a tidier button layout.
 - **Built in**: no need to install duoWallpaper separately.
+
+### Standalone duoWallpaper
+
+- The standalone wallpaper app is also updated to v1.15 with the same Single/Dual image modes and UI fixes (Exit button display, Exit to home, About/export removed).
+- Its APK is provided alongside this project's Release for anyone who wants it.
 
 ## Tips
 
