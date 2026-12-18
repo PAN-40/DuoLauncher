@@ -4,7 +4,7 @@
 
 - Device: Retroid Pocket Duo (Android 16)
 - Screens: upper 1920×1080 · lower 1280×960
-- Current version: v15.2 (based on Nova Launcher 8.1.6 dual-screen edition, with duoWallpaper built in)
+- Current version: v15.4 (based on Nova Launcher 8.1.6 dual-screen edition, with duoWallpaper built in)
 
 ## About
 
@@ -25,8 +25,15 @@ DuoLauncher builds on the mature Nova Launcher dual-screen edition to make full 
 ### Send Apps to the Upper Screen
 
 - Long-press any app on the lower screen and choose **“Send to upper screen”** to place its icon on the upper desktop.
-- Or choose **“Open on upper screen”** to launch the app straight to the upper screen.
 - Long-press an icon on the upper screen to view app info, pick a widget, or remove it.
+
+### Choose Which Screen to Open Apps On
+
+- Tap any regular app icon on the lower screen to open a centered dialog with just **“Open on upper screen”** and **“Open on lower screen”**.
+- Tick **“Remember this app's choice”** to remember the choice per app; the next tap opens the app directly on that screen without asking again.
+- To choose again, long-press the app → **“Reset app choice”**; the next tap shows the dialog again.
+- The dialog has a light fade/scale/slide transition.
+- This first version applies to regular app icons only; shortcuts and launches that already target a screen (upper-screen icons, Send to upper screen) are unaffected.
 
 ### Widgets on the Upper Screen
 
